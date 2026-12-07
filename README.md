@@ -84,13 +84,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 30 September 2026 - To: 30 October 2026
+From: 06 November 2026 - To: 06 December 2026
 
-Total Time: 97 hrs 8 mins
+Total Time: 182 hrs 3 mins
 
-TypeScript        38 hrs 32 mins        ██████████░░░░░░░░░░░░░░░   39.68 %
-Markdown          15 hrs 54 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.37 %
-Other             13 hrs 9 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.54 %
+Other             90 hrs 8 mins         ████████████░░░░░░░░░░░░░   49.51 %
 ```
 
 <!--END_SECTION:waka-->
