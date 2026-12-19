@@ -84,11 +84,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 16 November 2026 - To: 16 December 2026
+From: 17 November 2026 - To: 17 December 2026
 
-Total Time: 135 hrs 7 mins
+Total Time: 131 hrs 43 mins
 
-Other             80 hrs                ███████████████░░░░░░░░░░   59.21 %
+Other             79 hrs 56 mins        ███████████████░░░░░░░░░░   60.69 %
 ```
 
 <!--END_SECTION:waka-->
